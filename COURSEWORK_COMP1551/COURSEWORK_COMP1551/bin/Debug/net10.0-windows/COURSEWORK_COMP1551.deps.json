@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "COURSEWORK_COMP1551/1.0.0": {
+        "runtime": {
+          "COURSEWORK_COMP1551.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "COURSEWORK_COMP1551/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

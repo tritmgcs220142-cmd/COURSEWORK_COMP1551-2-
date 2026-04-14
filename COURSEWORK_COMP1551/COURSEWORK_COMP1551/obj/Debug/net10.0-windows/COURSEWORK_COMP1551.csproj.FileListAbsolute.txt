@@ -1,0 +1,16 @@
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\bin\Debug\net10.0-windows\COURSEWORK_COMP1551.exe
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\bin\Debug\net10.0-windows\COURSEWORK_COMP1551.deps.json
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\bin\Debug\net10.0-windows\COURSEWORK_COMP1551.runtimeconfig.json
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\bin\Debug\net10.0-windows\COURSEWORK_COMP1551.dll
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\bin\Debug\net10.0-windows\COURSEWORK_COMP1551.pdb
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.Form1.resources
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.csproj.GenerateResource.cache
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.GeneratedMSBuildEditorConfig.editorconfig
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.AssemblyInfoInputs.cache
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.AssemblyInfo.cs
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.csproj.CoreCompileInputs.cache
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.dll
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\refint\COURSEWORK_COMP1551.dll
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.pdb
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\COURSEWORK_COMP1551.genruntimeconfig.cache
+E:\green wich\Application Development\COURSEWORK_COMP1551\COURSEWORK_COMP1551\obj\Debug\net10.0-windows\ref\COURSEWORK_COMP1551.dll
